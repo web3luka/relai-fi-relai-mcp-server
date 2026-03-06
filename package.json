@@ -1,0 +1,27 @@
+{
+  "name": "relai-mcp-server",
+  "version": "0.1.0",
+  "description": "MCP server for RelAI — authorize agents and call paid APIs via x402",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "relai-mcp-server": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@cascade-fyi/sati-sdk": "^0.15.1",
+    "@modelcontextprotocol/sdk": "^1.6.1",
+    "ethers": "^6.16.0",
+    "node-fetch": "^3.3.2",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}
